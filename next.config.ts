@@ -9,7 +9,8 @@ const nextConfig: NextConfig = {
   images: {
     minimumCacheTTL: 2592000,
     remotePatterns: [
-      new URL("https://tin8j995p60dzs6k.public.blob.vercel-storage.com/**"),
+      new URL("https://tin8j995p60dzs6k.public.blob.vercel-storage.com/**"), // 本番
+      new URL("https://nlb385dhrhumk6fa.public.blob.vercel-storage.com/**"), // 検証
     ],
   },
   experimental: {
